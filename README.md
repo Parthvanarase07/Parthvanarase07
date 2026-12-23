@@ -1,20 +1,26 @@
 # 💫 About Me:
 ## 👋 Hi, I'm Parth Vanarase
 
-I'm a **Data & Software Engineering enthusiast** focused on building automated pipelines, AI-powered workflows, and interactive analytics dashboards. I enjoy turning messy, unstructured data into clean insights and real-time operational tools.
+I'm a **Data & Software Engineering enthusiast** focused on building automated pipelines, AI-powered workflows, web applications, and interactive analytics dashboards. I enjoy turning messy, unstructured data into clean insights and real-time operational tools.
 
 ---
 
 ## 🎯 What I Do
 * Build end-to-end **data engineering & automation pipelines** using Docker, FastAPI, n8n, and PostgreSQL.
-* Design interactive **Power BI dashboards** and write analytical **SQL** queries to uncover actionable business trends.
-* Integrate **LLMs (Google Gemini API)** into practical workflows for automated data extraction and alerting.
+* Develop interactive **web applications** like **TripCraft** that combine dynamic content generation, responsive UI, and AI-generated visuals.
+* Design **Power BI dashboards** and write analytical **SQL** queries to uncover actionable business trends.
+* Integrate **LLMs (Google Gemini API)** and **image generation AI** into practical workflows for automated data extraction, alerting, and visual experiences.
+
+## 🚀 Featured Projects
+* **[🚢 Intelligent Supply Chain Anomaly Detector](https://github.com/Parthvanarase07/supply-chain-anomaly-detector)** — End-to-end containerized pipeline (`FastAPI`, `Gemini API`, `n8n`, `PostgreSQL`, `Discord`, `Power BI`) that converts raw logistics alerts into structured risk records, sends real-time High/Critical alerts, and visualizes disruption trends.
+* **[🗺️ TripCraft](https://github.com/Parthvanarase07/TripCraft)** — Interactive travel itinerary generator web application (`HTML`, `Tailwind CSS`, `JavaScript`, `AI Image Generation`) that pairs structured day-by-day trip plans with curated image carousels and AI-generated destination visuals. *(Repo link placeholder—update if you name the repo differently.)*
 
 ## 💻 Tech Stack & Tools
-* **Languages:** Python, SQL, Java
+* **Languages:** Python, SQL, Java, JavaScript
+* **Frontend & Web:** HTML5, CSS3, Tailwind CSS, JavaScript
 * **Data & Analytics:** Power BI, Power Query, PostgreSQL, MySQL, Pandas
 * **Backend & Automation:** FastAPI, n8n, Docker, Docker Compose, Discord Webhooks
-* **Cloud & AI:** AWS (EC2), Google Gemini API, Oracle Cloud (OCI)
+* **Cloud & AI:** AWS (EC2), Google Gemini API, AI Image Generation, Oracle Cloud (OCI)
 * **Tools:** Git, GitHub, VS Code, PowerShell
 
 ---
@@ -28,6 +34,9 @@ I'm a **Data & Software Engineering enthusiast** focused on building automated p
 
 ## 🛠️ Tech Badges:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
