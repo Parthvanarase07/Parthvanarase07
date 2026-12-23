@@ -7,17 +7,17 @@ I'm a **Data & Software Engineering enthusiast** focused on building automated p
 
 ## 🎯 What I Do
 * Build end-to-end **data engineering & automation pipelines** using Docker, FastAPI, n8n, and PostgreSQL.
-* Develop interactive **web applications** like **TripCraft** that combine dynamic content generation, responsive UI, and AI-generated visuals.
+* Develop interactive **web applications** like **TripCraft** using React, Tailwind CSS, and JavaScript that combine dynamic content generation with AI-generated visuals.
 * Design **Power BI dashboards** and write analytical **SQL** queries to uncover actionable business trends.
 * Integrate **LLMs (Google Gemini API)** and **image generation AI** into practical workflows for automated data extraction, alerting, and visual experiences.
 
 ## 🚀 Featured Projects
 * **[🚢 Intelligent Supply Chain Anomaly Detector](https://github.com/Parthvanarase07/supply-chain-anomaly-detector)** — End-to-end containerized pipeline (`FastAPI`, `Gemini API`, `n8n`, `PostgreSQL`, `Discord`, `Power BI`) that converts raw logistics alerts into structured risk records, sends real-time High/Critical alerts, and visualizes disruption trends.
-* **[🗺️ TripCraft](https://github.com/Parthvanarase07/TripCraft)** — Interactive travel itinerary generator web application (`HTML`, `Tailwind CSS`, `JavaScript`, `AI Image Generation`) that pairs structured day-by-day trip plans with curated image carousels and AI-generated destination visuals.
+* **[🗺️ TripCraft](https://github.com/Parthvanarase07/TripCraft)** — Interactive travel itinerary generator web application (`React`, `HTML`, `Tailwind CSS`, `JavaScript`, `AI Image Generation`) that pairs structured day-by-day trip plans with curated image carousels and AI-generated destination visuals.
 
 ## 💻 Tech Stack & Tools
 * **Languages:** Python, SQL, Java, JavaScript
-* **Frontend & Web:** HTML5, CSS3, Tailwind CSS, JavaScript
+* **Frontend & Web:** React, HTML5, CSS3, Tailwind CSS, JavaScript
 * **Data & Analytics:** Power BI, Power Query, PostgreSQL, MySQL, Pandas
 * **Backend & Automation:** FastAPI, n8n, Docker, Docker Compose, Discord Webhooks
 * **Cloud & AI:** AWS (EC2), Google Gemini API, AI Image Generation, Oracle Cloud (OCI)
@@ -34,6 +34,7 @@ I'm a **Data & Software Engineering enthusiast** focused on building automated p
 
 ## 🛠️ Tech Badges:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
