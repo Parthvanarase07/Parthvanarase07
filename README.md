@@ -13,7 +13,7 @@ I'm a **Data & Software Engineering enthusiast** focused on building automated p
 
 ## 🚀 Featured Projects
 * **[🚢 Intelligent Supply Chain Anomaly Detector](https://github.com/Parthvanarase07/supply-chain-anomaly-detector)** — End-to-end containerized pipeline (`FastAPI`, `Gemini API`, `n8n`, `PostgreSQL`, `Discord`, `Power BI`) that converts raw logistics alerts into structured risk records, sends real-time High/Critical alerts, and visualizes disruption trends.
-* **[🗺️ TripCraft](https://github.com/Parthvanarase07/TripCraft)** — Interactive travel itinerary generator web application (`HTML`, `Tailwind CSS`, `JavaScript`, `AI Image Generation`) that pairs structured day-by-day trip plans with curated image carousels and AI-generated destination visuals. *(Repo link placeholder—update if you name the repo differently.)*
+* **[🗺️ TripCraft](https://github.com/Parthvanarase07/TripCraft)** — Interactive travel itinerary generator web application (`HTML`, `Tailwind CSS`, `JavaScript`, `AI Image Generation`) that pairs structured day-by-day trip plans with curated image carousels and AI-generated destination visuals.
 
 ## 💻 Tech Stack & Tools
 * **Languages:** Python, SQL, Java, JavaScript
